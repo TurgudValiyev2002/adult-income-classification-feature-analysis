@@ -1,0 +1,8 @@
+feature,importance
+num__education_num,0.48012555315811584
+num__hours_per_week,0.1878320617668213
+num__age,0.1509099676391797
+num__capital_gain,0.1454934958011359
+cat__workclass_private,0.013095073835107293
+cat__workclass_government,0.011566535287363944
+cat__workclass_self_employed,0.010977312512275867
