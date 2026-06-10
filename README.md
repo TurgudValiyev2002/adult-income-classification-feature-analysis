@@ -1,44 +1,49 @@
 # Adult Income Classification Feature Analysis
 
-## 1. Motivation
+## Motivation
 
-This lab uses a synthetic Adult-style income dataset because downloading UCI Adult may require internet. The goal is to practice tabular classification and feature interpretation without falsely claiming external data access.
+Income classification is a common tabular machine learning problem. It is useful for practicing preprocessing, model comparison, and feature interpretation. It also reminds us that social datasets require careful thinking about bias and fairness.
 
-## 2. Project Goal
+## Project Goal
 
-Build a small, reproducible AI research lab with clear outputs and honest limitations.
+We built a small Adult-style income classification experiment and compared logistic regression with random forest. The goal was to see which features drive the prediction and how the two models perform.
 
-## 3. Dataset, Paper, Or Problem Description
+## Dataset
 
-Dataset: synthetic Adult-style rows with age, education number, work hours, capital gain, and workclass.
+We used a controlled Adult-style tabular dataset with age, education number, weekly work hours, capital gain, workclass, and a binary income label. The dataset is not the official UCI Adult dataset; it is a local proxy so the project can run without external downloads.
 
-## 4. Tools
+## Tools
 
-Tools: Python, NumPy, pandas, scikit-learn, matplotlib.
+Python, NumPy, pandas, scikit-learn, and matplotlib.
 
-## 5. Models Or Methods
+## Method
 
-Methods: logistic regression and random forest.
+Numeric features were standardized, and the categorical workclass feature was one-hot encoded. We trained logistic regression and random forest using a 75/25 train-test split.
 
-## 6. Hyperparameters When Relevant
+## Hyperparameters
 
-Hyperparameters: 25 percent test split, random forest n_estimators=200, max_depth=5.
+Random forest used `n_estimators=200`, `max_depth=5`, and `random_state=42`. Logistic regression used `max_iter=1000`.
 
-## 7. Results
+## Results
 
-Results include model metrics, synthetic data, feature importance, and a figure.
+| Model | Accuracy | F1 | ROC-AUC |
+|---|---:|---:|---:|
+| Logistic Regression | 0.7800 | 0.6333 | 0.8409 |
+| Random Forest | 0.7967 | 0.6433 | 0.8388 |
 
-## 8. Interpretation Of Results
+Result files include the data table, model metrics, feature importance table, and feature importance figure.
 
-Interpretation: education, hours, and capital gain should dominate because the generator makes them predictive.
+## Interpretation
 
-## 9. Conclusion
+Random forest had slightly higher accuracy and F1, while logistic regression had slightly higher ROC-AUC. The difference is small, so the result should not be overinterpreted. Feature importance shows that education, work hours, age, and capital gain are useful predictors in this controlled dataset.
 
-Conclusion: feature analysis is useful, but conclusions about real society require the real dataset and fairness analysis.
+## Conclusion
 
-## 10. How To Run
+This project gives a clean tabular classification workflow. A future version should use the official Adult dataset and include fairness analysis across sensitive groups.
+
+## How To Run
 
 ```bash
 pip install -r requirements.txt
-python 1_*.py
+python 1_income_feature_analysis.py
 ```
