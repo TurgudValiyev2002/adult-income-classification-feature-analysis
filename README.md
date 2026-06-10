@@ -1,5 +1,10 @@
 # Adult Income Classification Feature Analysis
 
+![Project overview](assets/readme_project_overview.png)
+
+Figure: tabular classification workflow for Adult-style income prediction.
+
+
 ## Motivation
 
 Income classification is a common tabular machine learning problem. It is useful for practicing preprocessing, model comparison, and feature interpretation. It also reminds us that social datasets require careful thinking about bias and fairness.
