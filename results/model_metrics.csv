@@ -1,3 +1,3 @@
 model,accuracy,f1,roc_auc
-logistic_regression,0.78,0.6333,0.8409
-random_forest,0.7967,0.6433,0.8388
+logistic_regression,0.8113,0.69,0.9058
+random_forest,0.8005,0.6855,0.9103

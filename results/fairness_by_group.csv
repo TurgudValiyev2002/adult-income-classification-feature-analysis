@@ -1,0 +1,8 @@
+group_column,group,samples,true_positive_rate,false_positive_rate,positive_prediction_rate,actual_positive_rate
+sex,Male,7625,0.9063,0.329,0.5069,0.3081
+sex,Female,3681,0.7285,0.0548,0.1377,0.1231
+race,White,9735,0.8807,0.2425,0.4101,0.2626
+race,Black,1044,0.8248,0.1047,0.1992,0.1312
+race,Asian-Pac-Islander,320,0.8824,0.2128,0.3906,0.2656
+race,Amer-Indian-Eskimo,106,0.8462,0.2151,0.2925,0.1226
+race,Other,101,0.8182,0.0778,0.1584,0.1089

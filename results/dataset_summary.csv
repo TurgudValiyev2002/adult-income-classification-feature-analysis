@@ -1,0 +1,5 @@
+metric,value
+rows_after_cleaning,45222.0
+train_rows,33916.0
+test_rows,11306.0
+positive_income_rate,0.2478439697492371
