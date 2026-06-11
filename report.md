@@ -2,7 +2,7 @@
 
 ## Motivation
 
-The previous version used a synthetic Adult-style dataset. We replaced it with the real Adult dataset and added fairness metrics because demographic variables make this more than a simple accuracy task.
+We use the real Adult dataset and include fairness metrics because demographic variables make this more than a simple accuracy task.
 
 ## Dataset
 
@@ -22,4 +22,4 @@ For the random forest, the positive prediction rate was 0.5069 for Male and 0.13
 
 ## Conclusion
 
-The project now uses real data and reports both predictive and fairness metrics. The main lesson is that a model can have good ROC-AUC while still showing strong group-level disparities.
+The project uses real data and reports both predictive and fairness metrics. The main lesson is that a model can have good ROC-AUC while still showing strong group-level disparities.

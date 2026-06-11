@@ -73,7 +73,7 @@ The fairness analysis shows a large selection-rate gap by sex. The model predict
 
 ## Conclusion
 
-This project now uses the real Adult dataset and includes fairness analysis. The main result is not only model accuracy; it is that predictive performance must be discussed together with group-level behavior.
+This project uses the real Adult dataset and includes fairness analysis. The main result is not only model accuracy; it is that predictive performance must be discussed together with group-level behavior.
 
 ## How To Run
 
